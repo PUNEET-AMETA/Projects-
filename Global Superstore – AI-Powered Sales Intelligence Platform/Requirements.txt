@@ -1,1 +1,32 @@
 
+# Streamlit Application
+streamlit
+
+# Data Analysis
+pandas
+numpy
+
+# Database Connectivity
+sqlalchemy
+pymysql
+python-dotenv
+
+# Data Visualization
+plotly
+matplotlib
+
+# Machine Learning & Forecasting
+scikit-learn
+xgboost
+statsmodels
+
+# Generative AI & LLM
+groq
+
+# RAG & Vector Database
+chromadb
+sentence-transformers
+
+# Report Generation
+reportlab
+tabulate
