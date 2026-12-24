@@ -33,6 +33,8 @@ It combines traditional business intelligence with machine learning and Generati
 ### 2. Dashborad 2
 
 ![Sales Analytics](Screenshot/Screenshot%202026-12-24%20210258.png)
+![Sales Analytics](Screenshot/Screenshot%202026-12-24%20210332.png)
+
 
 ### 3. Streamlit – AI-Powered RAG
 
