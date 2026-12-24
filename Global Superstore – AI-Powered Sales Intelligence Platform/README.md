@@ -28,7 +28,7 @@ It combines traditional business intelligence with machine learning and Generati
 
 ### 1. Dashborad 1
 
-![Executive Overview](Screenshot/Screenshot%202026-12-24%20210345.png)
+![Executive Overview](Screenshot/Screenshot%202026-12-24%20210225.png)
 
 ### 2. Dashborad 2
 
